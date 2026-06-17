@@ -1,0 +1,6 @@
+#These are the required dependencies to run the software
+pandas
+numpy
+matplotlib
+streamlit 
+plotly
